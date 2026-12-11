@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Web Đọc Sách – Trang chủ</title><style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#161616;color:#eee;font-family:"Times New Roman",Times,serif;font-size:14px;line-height:1.6}
+button,input,select,textarea{font:inherit}
+a{color:#3498db}
+:focus-visible{outline:2px solid #ffd166;outline-offset:2px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+.top{background:#121212;padding:12px 0}
+.top .wrap{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-size:24px;font-weight:700;color:#fff;text-decoration:none}
+.logo b{color:#f0852d}
+.search{flex:1;min-width:180px}
+.search input{width:100%;padding:8px 14px;border-radius:20px;border:1px solid #333;background:#222;color:#eee}
+.btn{display:inline-block;padding:7px 14px;border-radius:4px;border:0;background:#3498db;color:#fff;font-weight:700;text-decoration:none;cursor:pointer}
+nav.menu{background:#f0852d}
+nav.menu ul{display:flex;gap:4px 22px;list-style:none;margin:0;padding:12px 0;flex-wrap:wrap}
+nav.menu a{color:#fff;font-weight:700;text-decoration:none;font-size:15px}
+nav.menu a[aria-current]{text-decoration:underline}
+.notice{border:1px solid #3498db;background:#1f2328;border-radius:6px;padding:12px 16px;margin:20px 0}
+.notice b{color:#f0852d}
+.bar{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;background:#1f1f1f;padding:12px 16px;border-radius:6px;margin-bottom:20px}
+.pill{border:1px solid #f0852d;color:#f0852d;border-radius:20px;padding:6px 14px;font-weight:700}
+.tags{display:flex;gap:8px;flex-wrap:wrap}
+.tags button{padding:5px 12px;border:0;border-radius:3px;background:#3498db;color:#fff;cursor:pointer}
+.tags button[aria-pressed=true]{background:#f0852d}
+h2{color:#ff5a4d;font-size:22px;border-bottom:1px solid #333;padding-bottom:8px;margin:28px 0 16px}
+h2:before{content:"★ "}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px}
+.card{background:#202020;border:1px solid #2c2c2c;border-radius:6px;padding:0 0 12px;text-align:center;text-decoration:none;color:#eee;display:block;overflow:hidden}
+.card .cv{position:relative}
+.cover{aspect-ratio:3/4;display:flex;align-items:center;justify-content:center;padding:14px;font-size:20px;font-weight:700;color:#fff;text-align:center}
+.badge{position:absolute;top:8px;font-size:12px;font-weight:700;padding:1px 8px;border-radius:4px;color:#fff}
+.b1{left:8px;background:#3498db}.b2{right:8px;background:#e74c3c}
+.card h3{font-size:15px;margin:12px 8px 2px}
+.card p{margin:0;color:#aaa}
+.empty{color:#aaa}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:#202020}
+th,td{padding:10px 14px;text-align:left;border:1px solid #2c2c2c}
+th{color:#f0852d;background:#262626}
+.prod{display:grid;grid-template-columns:240px 1fr;gap:24px;align-items:start;margin-top:24px}
+.prod .cover{border-radius:6px}
+.prod h1{margin:0 0 8px;font-size:26px;color:#fff}
+dl{display:grid;grid-template-columns:110px 1fr;gap:4px 12px;margin:0}
+dt{color:#f0852d;font-weight:700}dd{margin:0}
+blockquote{margin:0;padding:14px 18px;background:#202020;border-left:4px solid #f0852d;border-radius:4px}
+form{display:grid;gap:12px;max-width:520px}
+label{display:grid;gap:4px;font-weight:700}
+input[type=text],input[type=email],select,textarea{padding:8px 10px;background:#222;color:#eee;border:1px solid #444;border-radius:4px;width:100%}
+.msg{padding:10px 14px;border-radius:4px;border:1px solid #2ecc71;color:#2ecc71}
+.msg.err{border-color:#e74c3c;color:#e74c3c}
+.msg[hidden]{display:none}
+.cm{background:#202020;border:1px solid #2c2c2c;border-radius:6px;padding:12px 16px;margin-bottom:10px}
+.cm b{color:#f0852d}
+.stars{color:#ffd166}
+footer{border-top:1px solid #2c2c2c;margin-top:40px;padding:20px 0;color:#aaa}
+@media(max-width:640px){.prod{grid-template-columns:1fr}.prod .cover{max-width:240px}}
+.blank{min-height:90px}.cover.blank{background:#2a2a2a;border:1px dashed #555}.prod h1{min-height:34px}
+</style></head><body>
+<header><div class="top"><div class="wrap"><a class="logo" href="index.html">WEB<b>ĐỌCSÁCH</b></a><div class="search"><input type="search" id="q" placeholder="Bạn muốn tìm sách gì..." aria-label="Tìm sách"></div>
+<a class="btn" href="index.html#danh-muc">Danh mục</a><a class="btn" href="index.html#thanh-vien">Thành viên</a></div></div>
+<nav class="menu" aria-label="Menu chính"><div class="wrap"><ul><li><a href="index.html" aria-current="page">Trang Chủ</a></li><li><a href="sach1.html">Sách 1</a></li><li><a href="sach2.html">Sách 2</a></li><li><a href="sach3.html">Sách 3</a></li><li><a href="sach4.html">Sách 4</a></li><li><a href="sach5.html">Sách 5</a></li></ul></div></nav></header><main class="wrap"><div class="notice">Thông báo: Chào mừng thầy/cô và các bạn đến với <b>Dự án Web Đọc Sách - Tin học 12</b>. Nhấp vào từng cuốn sách bên dưới để xem nội dung chi tiết và để lại nhận xét!</div><div class="bar" id="danh-muc"><span class="pill">★ Thư viện 5 tác phẩm chọn lọc</span><div class="tags" role="group" aria-label="Lọc theo thể loại"><button type="button" data-g="Văn học" aria-pressed="false">Văn học</button><button type="button" data-g="Phiêu lưu" aria-pressed="false">Phiêu lưu</button><button type="button" data-g="Kỹ năng" aria-pressed="false">Kỹ năng</button><button type="button" data-g="Giả tưởng" aria-pressed="false">Giả tưởng</button></div></div><h2>Sách &amp; Truyện Nổi Bật (5 Trang Con)</h2><div class="grid"><a class="card" href="sach1.html" data-title="Vua Thăng Cấp" data-genre="Giả tưởng"><div class="cv"><div class="cover" style="background:#2b4c7e">Vua Thăng Cấp</div><span class="badge b1">Mới nhất</span><span class="badge b2">Hot</span></div><h3>Vua Thăng Cấp</h3><p>Chương 239</p></a><a class="card" href="sach2.html" data-title="Dế Mèn Phiêu Lưu Ký" data-genre="Phiêu lưu Văn học"><div class="cv"><div class="cover" style="background:#2e7d4f">Dế Mèn Phiêu Lưu Ký</div><span class="badge b1">Đề cử</span><span class="badge b2">Hot</span></div><h3>Dế Mèn Phiêu Lưu Ký</h3><p>10 chương</p></a><a class="card" href="sach3.html" data-title="Nhà Giả Kim" data-genre="Văn học"><div class="cv"><div class="cover" style="background:#a8641c">Nhà Giả Kim</div><span class="badge b1">Hay</span><span class="badge b2">Hot</span></div><h3>Nhà Giả Kim</h3><p>Trọn bộ</p></a><a class="card" href="sach4.html" data-title="Tuổi Trẻ Đáng Giá Bao Nhiêu" data-genre="Kỹ năng"><div class="cv"><div class="cover" style="background:#8a3b5c">Tuổi Trẻ Đáng Giá Bao Nhiêu</div><span class="badge b1">Kinh điển</span><span class="badge b2">Hot</span></div><h3>Tuổi Trẻ Đáng Giá Bao Nhiêu</h3><p>5 phần</p></a><a class="card" href="sach5.html" data-title="Đắc Nhân Tâm" data-genre="Kỹ năng"><div class="cv"><div class="cover" style="background:#4b5563">Đắc Nhân Tâm</div><span class="badge b1">Mới</span><span class="badge b2">Hot</span></div><h3>Đắc Nhân Tâm</h3><p>4 phần</p></a></div><p class="empty" id="none" hidden>Không tìm thấy sách phù hợp.</p><h2 id="thanh-vien">Danh Sách Thành Viên &amp; Trang Phụ Trách</h2><div class="tw"><table><thead><tr><th>STT</th><th>Tên thành viên</th><th>Tác phẩm phụ trách</th><th>Liên kết trang con</th></tr></thead><tbody><tr><td>1</td><td>Hồ Thái Bảo</td><td>Vua Thăng Cấp</td><td><a href="sach1.html">Xem trang Sách 1 →</a></td></tr><tr><td>2</td><td>Thành viên 2</td><td>Dế Mèn Phiêu Lưu Ký</td><td><a href="sach2.html">Xem trang Sách 2 →</a></td></tr><tr><td>3</td><td>Thành viên 3</td><td>Nhà Giả Kim</td><td><a href="sach3.html">Xem trang Sách 3 →</a></td></tr><tr><td>4</td><td>Thành viên 4</td><td>Tuổi Trẻ Đáng Giá Bao Nhiêu</td><td><a href="sach4.html">Xem trang Sách 4 →</a></td></tr><tr><td>5</td><td>Thành viên 5</td><td>Đắc Nhân Tâm</td><td><a href="sach5.html">Xem trang Sách 5 →</a></td></tr></tbody></table></div></main><footer><div class="wrap">Dự án Web Đọc Sách – Tin học 12. Trang minh họa cho học sinh.</div></footer><script>
+function norm(s){return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d")}
+(function(){
+var cards=document.querySelectorAll(".card[data-title]");
+if(cards.length){
+  var q=document.getElementById("q"),state={g:"all"},none=document.getElementById("none");
+  function run(){var k=norm(q.value.trim()),n=0;
+    cards.forEach(function(c){
+      var ok=(state.g==="all"||c.dataset.genre.indexOf(state.g)>-1)&&(!k||norm(c.dataset.title).indexOf(k)>-1);
+      c.hidden=!ok;if(ok)n++;});
+    none.hidden=n>0;}
+  q.addEventListener("input",run);
+  document.querySelectorAll(".tags button").forEach(function(b){
+    b.addEventListener("click",function(){
+      var on=b.getAttribute("aria-pressed")==="true";
+      document.querySelectorAll(".tags button").forEach(function(o){o.setAttribute("aria-pressed","false")});
+      state.g=on?"all":b.dataset.g;if(!on)b.setAttribute("aria-pressed","true");run();});});
+}
+var f=document.getElementById("dk");
+if(f)f.addEventListener("submit",function(e){e.preventDefault();
+  var ok=document.getElementById("ok"),er=document.getElementById("er");
+  var n=document.getElementById("hoten").value.trim(),m=document.getElementById("mail").value.trim();
+  ok.hidden=er.hidden=true;
+  if(!n){er.textContent="Hãy nhập họ và tên.";er.hidden=false;return}
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){er.textContent="Email chưa đúng định dạng, ví dụ: ten@gmail.com";er.hidden=false;return}
+  ok.textContent="Cảm ơn "+n+", thông tin của bạn đã được ghi nhận (biểu mẫu minh họa).";ok.hidden=false;f.reset();});
+var cf=document.getElementById("nx");
+if(cf)cf.addEventListener("submit",function(e){e.preventDefault();
+  var n=document.getElementById("cn").value.trim(),t=document.getElementById("ct").value.trim(),s=document.getElementById("cs").value;
+  if(!n||!t)return;
+  var d=document.createElement("div");d.className="cm";
+  var b=document.createElement("b");b.textContent=n;
+  var st=document.createElement("span");st.className="stars";st.textContent=" "+"★".repeat(+s)+"☆".repeat(5-s);
+  var p=document.createElement("div");p.textContent=t;
+  d.appendChild(b);d.appendChild(st);d.appendChild(p);
+  document.getElementById("cl").prepend(d);cf.reset();});
+})();
+</script></body></html>
